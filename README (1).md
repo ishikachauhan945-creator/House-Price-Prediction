@@ -2,7 +2,7 @@
 
 A machine learning system that predicts house prices based on property features, comparing multiple regression models and providing detailed performance analysis, feature importance, and visualizations.
 
-**Contributors:** Ishika Chauhan, Sakshi Adhikari, Harsh Aggarwal, Nishant Gupta
+Made by: Ishika Chauhan
 
 **Tech Stack:** Python, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn
 
